@@ -4,18 +4,18 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%231c2024'/%3E%3C/svg%3E"/>
-<title>금·은·BTC·ETH·HYPE·MU·SOXL·S&amp;P500·QQQ 실시간 청산맵 | 4개 거래소 합산 추정</title>
-<meta name="description" content="금(XAU), 은(XAG), 비트코인, 이더리움, HYPE, 마이크론, SOXL, S&amp;P500, QQQ의 실시간 청산 밀집 추정 맵입니다. 바이낸스·바이비트·OKX·하이퍼리퀴드 공개 미결제약정을 합산합니다. 추정치이며 투자 조언이 아닙니다."/>
-<meta name="keywords" content="청산맵, 금, 은, 비트코인, 이더리움, HYPE, 마이크론, SOXL, S&amp;P500, QQQ, XAU, XAG, 바이낸스, 바이비트, OKX, 하이퍼리퀴드, 청산 히트맵"/>
+<title>금·은·BTC·ETH·HYPE·MU·GOOGL·SOXL·S&amp;P500·QQQ 실시간 청산맵 | 4개 거래소 합산 추정</title>
+<meta name="description" content="금(XAU), 은(XAG), 비트코인, 이더리움, HYPE, 마이크론, 구글(GOOGL), SOXL, S&amp;P500, QQQ의 실시간 청산 밀집 추정 맵입니다. 바이낸스·바이비트·OKX·하이퍼리퀴드 공개 미결제약정을 합산합니다. 추정치이며 투자 조언이 아닙니다."/>
+<meta name="keywords" content="청산맵, 금, 은, 비트코인, 이더리움, HYPE, 마이크론, 구글, GOOGL, SOXL, S&amp;P500, QQQ, XAU, XAG, 바이낸스, 바이비트, OKX, 하이퍼리퀴드, 청산 히트맵"/>
 <meta name="author" content="실시간 청산맵"/>
 <meta name="robots" content="index,follow"/>
 <meta property="og:type" content="website"/>
 <meta property="og:locale" content="ko_KR"/>
-<meta property="og:title" content="금·은·BTC·ETH·HYPE·MU·SOXL·S&amp;P500·QQQ 실시간 청산맵"/>
+<meta property="og:title" content="금·은·BTC·ETH·HYPE·MU·GOOGL·SOXL·S&amp;P500·QQQ 실시간 청산맵"/>
 <meta property="og:description" content="바이낸스·바이비트·OKX·하이퍼리퀴드 공개 시세로 합산한 청산 밀집 추정 맵. 추정치이며 투자 조언이 아닙니다."/>
 <meta property="og:site_name" content="실시간 청산맵"/>
 <meta name="twitter:card" content="summary"/>
-<meta name="twitter:title" content="금·은·BTC·ETH·HYPE·MU·SOXL·S&amp;P500·QQQ 실시간 청산맵"/>
+<meta name="twitter:title" content="금·은·BTC·ETH·HYPE·MU·GOOGL·SOXL·S&amp;P500·QQQ 실시간 청산맵"/>
 <meta name="twitter:description" content="바이낸스·바이비트·OKX·하이퍼리퀴드 공개 시세로 합산한 청산 밀집 추정 맵. 추정치이며 투자 조언이 아닙니다."/>
 <link rel="canonical" id="canonical" href=""/>
 <style>
@@ -170,6 +170,7 @@
     <button type="button" data-tab="eth">이더리움</button>
     <button type="button" data-tab="hype">HYPE</button>
     <button type="button" data-tab="mu">마이크론</button>
+    <button type="button" data-tab="googl">구글</button>
     <button type="button" data-tab="soxl">SOXL</button>
     <button type="button" data-tab="sp500">S&amp;P500</button>
     <button type="button" data-tab="qqq">QQQ</button>
@@ -282,6 +283,18 @@
         bybit: { symbol: "MUUSDT", maxLev: 50 },
         okx: { instId: "MU-USDT-SWAP", maxLev: 50 },
         hl: { coin: "xyz:MU", dex: "xyz" }
+      },
+      foot: "모델 추정 · 나스닥 현물 주식이 아님 · 실제 청산 주문 아님 · 참고용 · 투자 권유가 아닙니다"
+    },
+    googl: {
+      id: "googl", tab: "구글",
+      title: "구글 청산맵 (GOOGL)",
+      coin: "xyz:GOOGL", dex: "xyz", digits: 2,
+      venues: {
+        binance: { symbol: "GOOGLUSDT", maxLev: 10 },
+        bybit: { symbol: "GOOGLUSDT", maxLev: 50 },
+        okx: { instId: "GOOGL-USDT-SWAP", maxLev: 50 },
+        hl: { coin: "xyz:GOOGL", dex: "xyz" }
       },
       foot: "모델 추정 · 나스닥 현물 주식이 아님 · 실제 청산 주문 아님 · 참고용 · 투자 권유가 아닙니다"
     },
@@ -1359,7 +1372,7 @@
   function publicUrl() {
     return SITE_URL || (location.origin + location.pathname);
   }
-  function shareText() { return "금·은·BTC·ETH·HYPE·MU·SOXL·S&P500·QQQ 실시간 청산맵 (바이낸스·바이비트·OKX·하이퍼리퀴드 합산 추정, 투자 조언 아님)"; }
+  function shareText() { return "금·은·BTC·ETH·HYPE·MU·GOOGL·SOXL·S&P500·QQQ 실시간 청산맵 (바이낸스·바이비트·OKX·하이퍼리퀴드 합산 추정, 투자 조언 아님)"; }
   function wireShare() {
     const url = publicUrl();
     const text = shareText();
